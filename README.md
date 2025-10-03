@@ -1,1 +1,1 @@
-# Asha-City
+# Asha-City This repository contains the source code for Asha City, a properties website. The project was developed to practice and solidify my skills in frontend web development. It features a clean, responsive layout built from the ground up using HTML for structure, CSS for styling, and the Bootstrap framework to ensure it looks great on all devices.
