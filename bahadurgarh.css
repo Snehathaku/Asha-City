@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&display=swap');
+
+@font-face {
+    font-family: 'conthraxsemi_bold';
+    src: url('/font/conthrax-semibold-webfont.woff2') format('woff2'),
+         url('/font/conthrax-semibold-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+body, html, .section-subtitle, .section-subtitle-welcome {
+  font-family: 'Lexend', sans-serif;
+}
+.section-title, .brochure-section h2 {
+  font-family: 'conthraxsemi_bold', 'Lexend', sans-serif; 
+}
+.text-orange {
+    color: #ff9900;
+}
+.btn-primary,
+.btn-primary:focus,
+.btn-primary:active:focus,
+.btn-submit {
+  background-color: #ff9900 !important; 
+  border-color: #ff9900 !important;
+  color: #fff !important;
+  font-weight: 600;
+  transition: background-color 0.2s, border-color 0.2s;
+  border-radius: 8px; 
+}
+
+.btn-primary:hover,
+.btn-submit:hover {
+  background-color: #e68a00 !important;
+  border-color: #e68a00 !important;
+}
+
+.brochure-section .btn-light {
+  color: #ff9900 !important;
+  border-color: #fff !important;
+  font-weight: 600;
+  border-radius: 50px;
+}
+.brochure-section .btn-light:hover {
+  background-color: #f0f0f0 !important;
+}
+.hero-section.hero-bahadurgarh {
+  padding: 0;
+  margin-top: 80px; 
+}
+.hero-section.hero-bahadurgarh .bahadurgarh-hero-img {
+  width: 100vw; 
+  height: 90vh; 
+  display: block;
+  object-fit: cover; 
+  border-radius: 0; 
+  box-shadow: none;
+}
+.bahadurgarh-about {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  background-color: #fff;
+}
+.bahadurgarh-about .section-subtitle {
+    color: #555;
+    text-transform: uppercase;
+}
+.bahadurgarh-about .section-subtitle-welcome {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #333;
+}
+.project-boasts .boast-item {
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+    min-height: 180px; 
+}
+.project-boasts .boast-item:hover {
+    transform: translateY(-5px);
+}
+.project-boasts .boast-icon {
+  font-size: 3rem;
+  color: #ff9900; 
+}
+.amenities-bahadurgarh {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #041d4c; 
+}
+.amenities-bahadurgarh .amenity-icon {
+  font-size: 2.5rem;
+  color: #fff;
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+.phases-section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+.phases-section .phase-img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+.phases-section .stats-icon {
+  font-size: 2rem;
+  color: #041d4c; 
+  margin-bottom: 0.25rem;
+}
+.phases-section .stats-row p {
+  line-height: 1.2;
+  font-size: 0.9rem;
+}
+.phases-section .btn-success {
+    background-color: #25d366; 
+    border-color: #25d366;
+}
+.phases-section .btn-success:hover {
+    background-color: #128c7e;
+    border-color: #128c7e;
+}
+.vicinity-bahadurgarh {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #f7f7f7;
+}
+.vicinity-card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.vicinity-card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.brochure-section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  background-color: #ff9900; 
+}
+.brochure-section h2 {
+  color: #fff;
+  font-family: 'conthraxsemi_bold', sans-serif;
+}
+.map-section {
+  padding-top: 0;
+  padding-bottom: 5rem;
+}
+.map-section iframe {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.contact-bahadurgarh {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #f8f9fa !important; 
+}
+.contact-bahadurgarh .contact-container {
+  box-shadow: none;
+  padding: 0;
+  background-color: transparent;
+}
+.contact-bahadurgarh .contact-details .contact-icon {
+    color: #ff9900;
+}
+.footer-section {
+    background-color: #03183A !important;
+}
+.footer-section .bg-light {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    height: 1px;
+}
